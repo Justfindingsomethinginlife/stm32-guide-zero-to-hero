@@ -2,7 +2,7 @@
 A guide to using stm32 microcontroller
 
 # scope
-In this repository, we will start with the stm32f103c6t8. This MCU is used the development board such as STM32 Bluepill. 
+In this repository, we will start with the stm32f103c8t6. This MCU is used the development board such as STM32 Bluepill. 
 More MCUs within my reach are expected.
 
 We will cover most things from writing the vector table and blinking an LED to usage of the pheriperals (I2C, SPI, UART, etc...).
